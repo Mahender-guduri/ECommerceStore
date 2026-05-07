@@ -1,0 +1,33 @@
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  background-color: var(--bg-color);
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: var(--text-color);
+  transition: all var(--transition-fast);
+}
+
+.btn:hover:not(:disabled) {
+  color: var(--accent-color);
+  background-color: var(--surface-color);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+}
+
+.value {
+  width: 32px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
